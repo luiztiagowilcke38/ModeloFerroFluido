@@ -1,0 +1,13 @@
+# Binaries
+ferrofluido
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files (large)
+*.dat
+*.npz
+
+# Generated graphics (optional, keep if wanted in repo, but usually excluded if generated)
+# graficos/
